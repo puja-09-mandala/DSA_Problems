@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0500-keyboard-row](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0796-rotate-string](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0804-unique-morse-code-words) |
 | [1108-defanging-an-ip-address](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/1108-defanging-an-ip-address) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0561-array-partition) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0654-maximum-binary-tree) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0508-most-frequent-subtree-sum](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0508-most-frequent-subtree-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0645-set-mismatch) |
 | [0706-design-hashmap](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0706-design-hashmap) |
 | [0804-unique-morse-code-words](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0804-unique-morse-code-words) |
