@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0326-power-of-three) |
+| [0492-construct-the-rectangle](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0492-construct-the-rectangle) |
 | [0509-fibonacci-number](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/puja-09-mandala/https-github.com-puja-09-mandala-DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
